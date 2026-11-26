@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Builds (PyInstaller)
+build/
+dist/
+*.spec
+
+# Dados locais (nunca commitar)
+*.db
+*.sqlite
+config.json
+.env
+
+# IDE / SO
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+desktop.ini

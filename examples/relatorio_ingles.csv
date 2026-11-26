@@ -1,0 +1,6 @@
+JobName,"Status","Data"
+VMW - SRV-ARQUIVOS,"Success","2026-07-12"
+VMW - SRV-BANCO,"Failed","2026-07-12"
+VMW - SRV-EMAIL,"Warning","2026-07-12"
+HYP - SRV-AD,"Success","2026-07-12"
+HYP - SRV-ERP,"Success","2026-07-12"
